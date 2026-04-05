@@ -1,0 +1,26 @@
+{
+  "name": "multi-coding-agents-mcp",
+  "version": "0.1.0",
+  "description": "Persistent shared memory MCP server for multi-agent coding workflows",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "better-sqlite3": "^12.8.0",
+    "drizzle-orm": "^0.30.10",
+    "pg": "^8.11.5",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^20.12.3",
+    "@types/pg": "^8.11.5",
+    "drizzle-kit": "^0.21.4",
+    "typescript": "^5.4.4"
+  }
+}
